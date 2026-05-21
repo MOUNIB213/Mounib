@@ -1,0 +1,6 @@
+{
+  "name": "Mounib Khaldi Portfolio",
+  "description": "Professional portfolio and dashboard for Mounib Khaldi, AI, Python, Web Developer, and Telegram Bot builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
